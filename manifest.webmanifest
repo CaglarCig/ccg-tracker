@@ -1,0 +1,22 @@
+{
+  "name": "ÇÇG Tracker",
+  "short_name": "ÇÇG Tracker",
+  "description": "Personal tracker for training, sleep, study and goals.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f3",
+  "theme_color": "#f7f6f3",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Sleep", "url": "./#/add/sleep" },
+    { "name": "Study", "url": "./#/life/study" },
+    { "name": "Gym", "url": "./#/add/gym" },
+    { "name": "Climbing", "url": "./#/add/climb" }
+  ]
+}
